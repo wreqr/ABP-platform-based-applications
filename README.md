@@ -1,32 +1,83 @@
-
 # ABP Platform Based Applications
 
-Repository ini berisi rekam jejak pembelajaran, latihan mingguan (*sample code*), hingga hasil proyek akhir saya selama mengambil mata kuliah **Aplikasi Berbasis Platform (ABP)**.
+Repository ini berisi dokumentasi hasil pembelajaran, latihan, dan proyek yang saya kerjakan selama menempuh mata kuliah **Aplikasi Berbasis Platform (ABP)** di Telkom University Surabaya.
 
-## 📌 Deskripsi
+## 📌 Tentang Repository
 
-Mata kuliah Aplikasi Berbasis Platform berfokus pada pengembangan aplikasi modern (*backend*, *frontend*, dan *mobile*) dengan memanfaatkan berbagai arsitektur platform serta *framework* terkini. 
+Repository ini menggunakan **branch** untuk memisahkan setiap tugas, latihan, maupun proyek. Dengan demikian, setiap branch merepresentasikan satu topik atau satu hasil pengerjaan sehingga riwayat pengembangan setiap proyek tetap terorganisir dan mudah ditelusuri.
 
-Repository ini berfungsi sebagai dokumentasi pengembangan proyek yang mencakup:
-* **Latihan & Sample Code:** Implementasi modul mingguan, manipulasi data, dan integrasi API dasar.
-* **Proyek Akhir (Warehouse Ballqish - WMS):** Sistem manajemen pergudangan (*Warehouse Management System*) utuh yang dibangun untuk mengelola inventaris, transaksi, dan operasional gudang secara efisien.
+Contoh struktur branch:
+
+| Branch | Deskripsi |
+|---------|-----------|
+| `main` | Dokumentasi repository dan informasi umum |
+| `login-page` | Implementasi Login Page menggunakan HTML, CSS, dan JavaScript |
+| `ajax` | Implementasi AJAX dan komunikasi client-server |
+| `laravel-1` | Latihan Laravel 1 |
+| `laravel-2` | Latihan Laravel 2 |
+| `week-9-ballqish` | Pengembangan aplikasi Flutter Ballqish |
+| `week-10-networking` | Networking Flutter |
+| *(dan branch lainnya)* | Dokumentasi tugas dan proyek sesuai materi perkuliahan |
+
+> **Catatan:** Untuk melihat source code suatu tugas, silakan berpindah ke branch yang sesuai.
+
+---
+
+## 📚 Materi yang Dipelajari
+
+Selama perkuliahan ABP, saya mempelajari berbagai konsep pengembangan aplikasi berbasis platform, antara lain:
+
+- HTML, CSS, dan JavaScript
+- AJAX
+- PHP
+- Laravel Framework
+- REST API
+- Flutter
+- Integrasi Frontend dan Backend
+- Database Management
+- Version Control menggunakan Git dan GitHub
+
+---
 
 ## 🛠️ Teknologi & Tools
 
-Dalam pengerjaan seluruh latihan dan proyek di repository ini, saya fokus pada *stack* **Web & Mobile Development**:
+Repository ini menggunakan beberapa teknologi berikut:
 
-* **Backend:** Laravel (PHP)
-* **Mobile App:** Flutter (Dart)
-* **Frontend Web:** HTML, CSS, JavaScript, AJAX
-* **Database:** MySQL / PostgreSQL
-* **Version Control & Collaboration:** Git & GitHub
-
-## 🚀 Fitur Utama (Warehouse Ballqish - WMS)
-
-* Manajemen Stok & Barang Keluar/Masuk
-* Pencatatan Kategori & Lokasi Gudang
-* Dashboard & Laporan Operasional
-* Integrasi RESTful API untuk Web & Mobile
+- **Backend:** Laravel (PHP)
+- **Frontend:** HTML, CSS, JavaScript, AJAX
+- **Mobile Development:** Flutter (Dart)
+- **Database:** MySQL / PostgreSQL
+- **Version Control:** Git & GitHub
 
 ---
-*Dikembangkan untuk memenuhi tugas dan penilaian mata kuliah Aplikasi Berbasis Platform.*
+
+## 🚀 Proyek Utama
+
+Selain latihan mingguan, repository ini juga memuat proyek yang dikembangkan selama perkuliahan, di antaranya:
+
+### Warehouse Ballqish (Warehouse Management System)
+
+Sistem manajemen pergudangan yang dikembangkan untuk membantu pengelolaan operasional gudang, meliputi:
+
+- Manajemen stok barang
+- Barang masuk dan barang keluar
+- Kategori produk
+- Dashboard operasional
+- RESTful API
+- Integrasi Web dan Mobile
+
+---
+
+## 📂 Cara Mengakses Source Code
+
+Repository ini menggunakan **branch-based organization**.
+
+Untuk melihat source code suatu tugas:
+
+1. Buka menu **Branch** pada halaman GitHub.
+2. Pilih branch sesuai nama tugas atau proyek.
+3. Source code akan ditampilkan sesuai branch yang dipilih.
+
+---
+
+Dikembangkan sebagai dokumentasi pembelajaran dan proyek selama mengikuti mata kuliah **Aplikasi Berbasis Platform (ABP)** di **Telkom University Surabaya**.
