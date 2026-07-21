@@ -1,83 +1,190 @@
-# ABP Platform Based Applications
+<div align="center">
 
-Repository ini berisi dokumentasi hasil pembelajaran, latihan, dan proyek yang saya kerjakan selama menempuh mata kuliah **Aplikasi Berbasis Platform (ABP)** di Telkom University Surabaya.
+# 📱 Aplikasi Berbasis Platform (ABP)
 
-## 📌 Tentang Repository
+### Platform-Based Application Course Portfolio
 
-Repository ini menggunakan **branch** untuk memisahkan setiap tugas, latihan, maupun proyek. Dengan demikian, setiap branch merepresentasikan satu topik atau satu hasil pengerjaan sehingga riwayat pengembangan setiap proyek tetap terorganisir dan mudah ditelusuri.
+Repository ini merupakan dokumentasi seluruh proses pembelajaran, latihan, serta proyek yang saya kerjakan selama mengikuti mata kuliah **Aplikasi Berbasis Platform (ABP)** di **Telkom University Surabaya**.
 
-Contoh struktur branch:
+![GitHub last commit](https://img.shields.io/github/last-commit/wreqr/ABP-platform-based-applications)
+![GitHub repo size](https://img.shields.io/github/repo-size/wreqr/ABP-platform-based-applications)
+![GitHub language count](https://img.shields.io/github/languages/count/wreqr/ABP-platform-based-applications)
+![GitHub top language](https://img.shields.io/github/languages/top/wreqr/ABP-platform-based-applications)
+
+</div>
+
+---
+
+# 📖 About
+
+Repository ini berisi kumpulan hasil pembelajaran, latihan, dan implementasi berbagai teknologi pengembangan aplikasi berbasis platform selama satu semester.
+
+Agar lebih terorganisir, **setiap tugas atau proyek ditempatkan pada branch yang berbeda**, sehingga riwayat pengembangan setiap proyek tetap terpisah dan mudah dipelajari.
+
+> **📌 Catatan:** Branch `main` hanya berisi dokumentasi repository. Untuk melihat source code, silakan berpindah ke branch yang sesuai.
+
+---
+
+# 🌳 Branch Structure
 
 | Branch | Deskripsi |
 |---------|-----------|
-| `main` | Dokumentasi repository dan informasi umum |
-| `login-page` | Implementasi Login Page menggunakan HTML, CSS, dan JavaScript |
-| `ajax` | Implementasi AJAX dan komunikasi client-server |
-| `laravel-1` | Latihan Laravel 1 |
-| `laravel-2` | Latihan Laravel 2 |
-| `week-9-ballqish` | Pengembangan aplikasi Flutter Ballqish |
-| `week-10-networking` | Networking Flutter |
-| *(dan branch lainnya)* | Dokumentasi tugas dan proyek sesuai materi perkuliahan |
+| `main` | Dokumentasi repository |
+| `login-page` | Login Page menggunakan HTML, CSS, JavaScript |
+| `ajax` | Implementasi AJAX & Client-Server Communication |
+| `tutorial-css` | Latihan HTML & CSS |
+| `laravel-1` | Dasar Laravel Framework |
+| `laravel-2` | Routing, Authentication & MVC Laravel |
+| `tugas` | Kumpulan tugas perkuliahan |
+| `attendance-system` | Sistem Absensi Sederhana |
+| `week-9-ballqish` | Flutter Mobile Development |
+| `week-10-networking` | Flutter Networking & REST API |
+| `warehouse-ballqish` | Final Project Warehouse Management System |
 
-> **Catatan:** Untuk melihat source code suatu tugas, silakan berpindah ke branch yang sesuai.
+> Branch akan terus diperbarui sesuai perkembangan pembelajaran selama perkuliahan.
 
 ---
 
-## 📚 Materi yang Dipelajari
+# 📚 Course Materials
 
-Selama perkuliahan ABP, saya mempelajari berbagai konsep pengembangan aplikasi berbasis platform, antara lain:
+Selama mengikuti mata kuliah **Aplikasi Berbasis Platform**, saya mempelajari berbagai materi, di antaranya:
 
-- HTML, CSS, dan JavaScript
+- HTML5
+- CSS3
+- JavaScript
 - AJAX
 - PHP
 - Laravel Framework
-- REST API
 - Flutter
-- Integrasi Frontend dan Backend
-- Database Management
-- Version Control menggunakan Git dan GitHub
+- REST API
+- Mobile Development
+- CRUD Application
+- Authentication
+- Routing
+- MVC Architecture
+- Database Integration
+- Git & GitHub
 
 ---
 
-## 🛠️ Teknologi & Tools
+# 🛠️ Technology Stack
 
-Repository ini menggunakan beberapa teknologi berikut:
+### Frontend
 
-- **Backend:** Laravel (PHP)
-- **Frontend:** HTML, CSS, JavaScript, AJAX
-- **Mobile Development:** Flutter (Dart)
-- **Database:** MySQL / PostgreSQL
-- **Version Control:** Git & GitHub
+- HTML5
+- CSS3
+- JavaScript
+- AJAX
 
----
+### Backend
 
-## 🚀 Proyek Utama
+- PHP
+- Laravel Framework
 
-Selain latihan mingguan, repository ini juga memuat proyek yang dikembangkan selama perkuliahan, di antaranya:
+### Mobile
 
-### Warehouse Ballqish (Warehouse Management System)
+- Flutter
+- Dart
 
-Sistem manajemen pergudangan yang dikembangkan untuk membantu pengelolaan operasional gudang, meliputi:
+### Database
 
-- Manajemen stok barang
-- Barang masuk dan barang keluar
-- Kategori produk
-- Dashboard operasional
-- RESTful API
-- Integrasi Web dan Mobile
+- MySQL
+- PostgreSQL
 
----
+### Tools
 
-## 📂 Cara Mengakses Source Code
-
-Repository ini menggunakan **branch-based organization**.
-
-Untuk melihat source code suatu tugas:
-
-1. Buka menu **Branch** pada halaman GitHub.
-2. Pilih branch sesuai nama tugas atau proyek.
-3. Source code akan ditampilkan sesuai branch yang dipilih.
+- Visual Studio Code
+- Android Studio
+- Git
+- GitHub
+- Postman
+- XAMPP
 
 ---
 
-Dikembangkan sebagai dokumentasi pembelajaran dan proyek selama mengikuti mata kuliah **Aplikasi Berbasis Platform (ABP)** di **Telkom University Surabaya**.
+# 🚀 Final Project
+
+## 📦 Warehouse Ballqish (Warehouse Management System)
+
+Sebagai proyek akhir mata kuliah, saya mengembangkan sistem manajemen pergudangan yang bertujuan membantu proses operasional gudang secara digital.
+
+### Fitur
+
+- 📦 Manajemen Barang
+- 📥 Barang Masuk
+- 📤 Barang Keluar
+- 🗂️ Kategori Barang
+- 📍 Lokasi Penyimpanan
+- 👥 Manajemen User
+- 📊 Dashboard
+- 📈 Laporan
+- 🔗 REST API
+- 📱 Integrasi Web & Mobile
+
+---
+
+# 📂 Repository Organization
+
+Repository ini menggunakan konsep **Branch-Based Project Management**, sehingga setiap branch hanya berisi satu topik atau satu proyek.
+
+Contoh:
+
+```text
+ABP-platform-based-applications
+│
+├── main
+├── login-page
+├── ajax
+├── tutorial-css
+├── laravel-1
+├── laravel-2
+├── attendance-system
+├── week-9-ballqish
+├── week-10-networking
+└── warehouse-ballqish
+```
+
+---
+
+# 📌 How to View Projects
+
+1. Buka menu **Branch** pada GitHub.
+2. Pilih branch yang ingin dilihat.
+3. Source code akan berubah sesuai branch yang dipilih.
+
+---
+
+# 🎯 Learning Outcomes
+
+Melalui repository ini saya mempelajari:
+
+- Pengembangan Web Modern
+- Pengembangan Mobile Application
+- REST API Integration
+- Laravel MVC
+- Flutter Development
+- Database Design
+- Version Control menggunakan Git
+- Collaborative Development menggunakan GitHub
+
+---
+
+# 👨‍💻 Author
+
+**Galang Ubaidillah**
+
+S1 Informatika  
+Telkom University Surabaya
+
+GitHub:
+https://github.com/wreqr
+
+---
+
+<div align="center">
+
+### ⭐ Thank you for visiting this repository!
+
+Jika repository ini bermanfaat, jangan lupa berikan ⭐ pada repository ini.
+
+</div>
