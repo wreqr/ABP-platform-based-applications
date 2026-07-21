@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ONLINE MEDIA</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&display=swap" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    background-color: #f8f9fa;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* HEADER */
+.header {
+    padding: 25px 0 10px 0;
+}
+
+.logo {
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.logo span:first-child {
+    color: #00aaff;
+}
+
+.logo span:last-child {
+    color: #ffc107;
+}
+
+/* NAVIGATION */
+.navbar {
+    background-color: #007bff;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.navbar li {
+    padding: 15px 12px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: white;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+/* GRID CONTENT */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin: 40px auto;
+    width: 80%;
+}
+
+.box {
+    position: relative;
+    aspect-ratio: 1 / 1;
+    color: white;
+    padding: 20px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+}
+
+.box i {
+    font-size: 70px;
+    margin-top: 30px;
+}
+
+.box span {
+    position: absolute;
+    bottom: 15px;
+    left: 20px;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+/* COLORS */
+.green { background-color: #28a745; }
+.orange { background-color: #fd7e14; }
+.red { background-color: #dc3545; }
+.blue { background-color: #17a2b8; }
+.yellow { background-color: #ffc107; }
+
+</style>
+</head>
+<body>
+
+<div class="container">
+
+    <!-- HEADER -->
+    <div class="header">
+        <div class="logo">
+            <span>ONLINE</span> <span>MEDIA</span>
+        </div>
+    </div>
+
+    <!-- NAVIGATION -->
+    <nav class="navbar">
+        <ul>
+            <li><a href="#">HOME</a></li>
+            <li><a href="#">STRATEGY</a></li>
+            <li><a href="#">SOLUSI</a></li>
+            <li><a href="#">MARKETING</a></li>
+            <li><a href="#">WORKSHOP</a></li>
+            <li><a href="#">OUR WORK</a></li>
+            <li><a href="#">PRODUK</a></li>
+            <li><a href="#">PARTNER</a></li>
+            <li><a href="#">INSPIRASI</a></li>
+            <li><a href="#">FAQ</a></li>
+        </ul>
+    </nav>
+
+    <!-- GRID CONTENT -->
+    <div class="grid">
+
+        <div class="box green">
+            <i class="fa-solid fa-chart-pie"></i>
+            <span>Analytic</span>
+        </div>
+
+        <div class="box orange">
+            <i class="fa-solid fa-temperature-half"></i>
+            <span>Creative</span>
+        </div>
+
+        <div class="box red">
+            <i class="fa-solid fa-desktop"></i>
+            <span>Development</span>
+        </div>
+
+        <div class="box blue">
+            <i class="fa-solid fa-gears"></i>
+            <span>Marketing</span>
+        </div>
+
+        <div class="box yellow">
+            <i class="fa-solid fa-circle-play"></i>
+            <span>Media</span>
+        </div>
+
+        <div class="box green">
+            <i class="fa-solid fa-rocket"></i>
+            <span>Optimitation</span>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
